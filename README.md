@@ -14,7 +14,6 @@
 
 ### ⚽ [Futeba dos Parças](https://futebadosparcas.web.app)
 
-[![Android CI](https://github.com/TechFernandesLTDA/futeba-dos-parcas/actions/workflows/android-ci.yml/badge.svg)](https://github.com/TechFernandesLTDA/futeba-dos-parcas/actions/workflows/android-ci.yml)
 [![Version](https://img.shields.io/badge/version-1.21.3-green.svg)](https://github.com/TechFernandesLTDA/futeba-dos-parcas/releases)
 
 App completo para organização de peladas com:
