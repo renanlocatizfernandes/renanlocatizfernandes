@@ -2,7 +2,7 @@
 
 ## Desenvolvedor Full-Stack & Mobile
 
-- 🔭 Atualmente construindo **[Futeba dos Parças](https://github.com/TechFernandesLTDA/futeba-dos-parcas)** — app Android/iOS/Web para organizar peladas com gamificação
+- 🔭 Atualmente construindo **[Futeba dos Parças](https://futebadosparcas.com.br)** — app Android/iOS/Web para organizar peladas com gamificação
 - 🌱 Stack principal: **Kotlin Multiplatform**, **Compose**, **React + TypeScript**, **Firebase**, **Node.js**
 - 💬 Pergunte-me sobre arquitetura mobile, Firebase, CI/CD com GitHub Actions
 - 📫 Contato: renan.fernandes@outlook.com
@@ -13,9 +13,6 @@
 ## 🚀 Projeto Principal
 
 ### ⚽ [Futeba dos Parças](https://futebadosparcas.web.app)
-
-[![Android CI](https://github.com/TechFernandesLTDA/futeba-dos-parcas/actions/workflows/android-ci.yml/badge.svg)](https://github.com/TechFernandesLTDA/futeba-dos-parcas/actions/workflows/android-ci.yml)
-[![Version](https://img.shields.io/badge/version-1.21.3-green.svg)](https://github.com/TechFernandesLTDA/futeba-dos-parcas/releases)
 
 App completo para organização de peladas com:
 - 🏆 Sistema de XP, níveis e ligas ranqueadas
