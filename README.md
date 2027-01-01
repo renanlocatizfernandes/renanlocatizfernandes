@@ -1,70 +1,57 @@
-# Olá, me chamo Renan Locatiz Fernandes 👋
+# Olá, eu sou o Renan 👋
 
-## Desenvolvedor Full-Stack & Mobile
+**Fundador da [Tech Fernandes](https://techfernandes.com.br), em Curitiba.** Crio aplicativos, agentes de IA e automações, da primeira ideia até a loja.
 
-- 🔭 Atualmente construindo **[Futeba dos Parças](https://futebadosparcas.com.br)** — app Android/iOS/Web para organizar peladas com gamificação
-- 🌱 Stack principal: **Kotlin Multiplatform**, **Compose**, **React + TypeScript**, **Firebase**, **Node.js**
-- 💬 Pergunte-me sobre arquitetura mobile, Firebase, CI/CD com GitHub Actions
-- 📫 Contato: renan.fernandes@outlook.com
-- ⚡ Curiosidade: mantenho runners self-hosted em Mac M-series para CI do Futeba dos Parças
+[![Site](https://img.shields.io/badge/Site-techfernandes.com.br-1C64C8?style=flat-square)](https://techfernandes.com.br)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-renanlfernandes-0A1628?style=flat-square)](https://www.linkedin.com/in/renanlfernandes/)
+[![E-mail](https://img.shields.io/badge/E--mail-renan.fernandes%40outlook.com-12A98E?style=flat-square)](mailto:renan.fernandes@outlook.com)
 
----
+## O que eu faço
 
-## 🚀 Projeto Principal
+- **Produtos próprios:** 11 no ar, para celular, web e computador.
+- **IA aplicada:** agentes que atendem e executam tarefas, com uma pessoa conferindo onde a decisão importa.
+- **Automação e integrações:** sistemas, APIs e dados conectados, com menos trabalho repetitivo.
+- **[CRM para WhatsApp](https://techfernandes.com.br/crm/):** contatos, histórico e próximo passo em um só lugar.
 
-### ⚽ [Futeba dos Parças](https://futebadosparcas.web.app)
+## Produtos no ar
 
-App completo para organização de peladas com:
-- 🏆 Sistema de XP, níveis e ligas ranqueadas
-- 📊 Estatísticas, badges e conquistas
-- 🗺️ Localização de quadras e arenas via Google Maps
-- 💰 Caixinha do grupo e gestão financeira
-- 🔔 Notificações push e Cloud Functions
-- 📱 Android nativo + Web PWA + Cloud Functions
+### Celular e web
 
-| Android | Web |
-|---------|-----|
-| Kotlin + Compose + KMP | React + MUI + Vite |
-| Firebase Android SDK | Firebase Web SDK v10 |
-| Koin DI + Coroutines | TanStack Query + Context |
+| | Produto | Para que serve | Onde |
+|:-:|---|---|---|
+| <img src="https://raw.githubusercontent.com/TechFernandesLTDA/.github/main/profile/assets/apps/repia.webp" width="36" alt=""> | **[Repia](https://techfernandes.com.br/apps/repia/)** | Ficha de treino: carga e séries em um toque, até sem internet | Android · iPhone · Web |
+| <img src="https://raw.githubusercontent.com/TechFernandesLTDA/.github/main/profile/assets/apps/meia.webp" width="36" alt=""> | **[MeIA](https://techfernandes.com.br/apps/meia/)** | O copiloto do MEI: DAS no prazo, teto de faturamento e Pix com QR Code | Android · Web |
+| <img src="https://raw.githubusercontent.com/TechFernandesLTDA/.github/main/profile/assets/apps/futeba.webp" width="36" alt=""> | **[Futeba dos Parças](https://techfernandes.com.br/futeba/)** | A pelada organizada: presença, times, placar e ranking do grupo | Android · iPhone · Web |
+| <img src="https://raw.githubusercontent.com/TechFernandesLTDA/.github/main/profile/assets/apps/cuidia.webp" width="36" alt=""> | **[Cuidia](https://techfernandes.com.br/apps/cuidia/)** | Para que serve o remédio, em palavras simples e com a fonte da Anvisa | Android · iPhone · Web |
+| <img src="https://raw.githubusercontent.com/TechFernandesLTDA/.github/main/profile/assets/apps/rotia.webp" width="36" alt=""> | **[Rotia](https://techfernandes.com.br/apps/rotia/)** | Avisa IPVA, licenciamento e revisão, e mostra o custo por km do carro | Android · iPhone · Web |
+| <img src="https://raw.githubusercontent.com/TechFernandesLTDA/.github/main/profile/assets/apps/assepia.webp" width="36" alt=""> | **[Assepia](https://techfernandes.com.br/apps/assepia/)** | Controle de infecção hospitalar, com a fonte oficial citada | Android · iPhone · Web |
+| <img src="https://raw.githubusercontent.com/TechFernandesLTDA/.github/main/profile/assets/apps/kronoflow.webp" width="36" alt=""> | **[KronoFlow](https://techfernandes.com.br/kronoflow/)** | Rotina, agenda e foco, sem cadastro nem anúncios | Android · iPhone · Web |
+| <img src="https://raw.githubusercontent.com/TechFernandesLTDA/.github/main/profile/assets/apps/curtia.webp" width="36" alt=""> | **[Curtia](https://techfernandes.com.br/apps/curtia/)** | Um mapa novo por dia, igual para todos: ache a rota mais curta | Android · iPhone · Web |
 
----
+### Computador
 
-## 🛠️ Tech Stack
+| | Produto | Para que serve | Onde |
+|:-:|---|---|---|
+| <img src="https://raw.githubusercontent.com/TechFernandesLTDA/.github/main/profile/assets/apps/macforever.webp" width="36" alt=""> | **[MacForever](https://techfernandes.com.br/macforever/)** | A saúde do Mac: backup, segurança, espaço em disco e desempenho | macOS |
+| <img src="https://raw.githubusercontent.com/TechFernandesLTDA/.github/main/profile/assets/apps/macdoor.webp" width="36" alt=""> | **[MacDoor](https://techfernandes.com.br/macdoor/)** | Janelas ao vivo no Dock e troca rápida entre elas | macOS |
+| <img src="https://raw.githubusercontent.com/TechFernandesLTDA/.github/main/profile/assets/apps/meetily.webp" width="36" alt=""> | **[Meetily Live Plus](https://techfernandes.com.br/meetily-live-plus/)** | Grava, transcreve e resume reuniões no próprio computador | macOS · Windows · Linux |
 
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" width="40" height="40" title="Kotlin"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="40" height="40" title="TypeScript"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="40" height="40" title="React"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" width="40" height="40" title="Firebase"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="40" height="40" title="Node.js"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="40" height="40" title="PostgreSQL"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg" width="40" height="40" title="Android Studio"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gradle/gradle-original.svg" width="40" height="40" title="Gradle"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="40" height="40" title="GitHub Actions"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="40" height="40" title="Docker"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="40" height="40" title="Git"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" height="40" title="Python"/>
-</p>
+## Código aberto
 
----
+**[Meetily Live Plus](https://github.com/TechFernandesLTDA/meetily)**, sob licença MIT. É a minha versão modificada do [Meetily](https://github.com/Zackriya-Solutions/meetily), da Zackriya Solutions, sem vínculo oficial. O código dos outros produtos é privado.
 
-## 📬 Contatos
+## Com o que eu trabalho
 
-<div>
-<a href="https://www.linkedin.com/in/renanlfernandes/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="mailto:renan.fernandes@outlook.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-<a href="https://www.instagram.com/renanlocatizfernandes/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
-<a href="https://www.youtube.com/c/Renan_kakinho" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
-<a href="https://www.twitch.tv/renankakinho" target="_blank"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white"></a>
-</div>
+| Área | Tecnologias |
+|---|---|
+| **Celular** | React Native com Expo, Kotlin Multiplatform, Jetpack Compose, Flutter |
+| **Computador** | Swift e SwiftUI, Rust, Tauri |
+| **Web** | TypeScript, React, Next.js |
+| **Servidor e dados** | Python, Node.js, Firebase, PostgreSQL, Docker |
+| **IA e automação** | Claude, modelos locais, n8n |
 
----
+## Vamos conversar
 
-<div>
-<a href="https://github.com/renanlocatizfernandes">
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=renanlocatizfernandes&layout=compact&langs_count=7&theme=dracula"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=renanlocatizfernandes&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-</div>
+Tem um processo que dá trabalho demais ou uma ideia de aplicativo? Escreva para **[contato@techfernandes.com.br](mailto:contato@techfernandes.com.br)**.
 
-![Snake animation](https://github.com/renanlocatizfernandes/renanlocatizfernandes/blob/output/github-contribution-grid-snake.svg)
+Também estou no [Instagram](https://www.instagram.com/renanlocatizfernandes/), no [YouTube](https://www.youtube.com/c/Renan_kakinho) e na [Twitch](https://www.twitch.tv/renankakinho).
