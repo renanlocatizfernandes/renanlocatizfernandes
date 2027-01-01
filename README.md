@@ -13,6 +13,19 @@
 - **Automação e integrações:** sistemas, APIs e dados conectados, com menos trabalho repetitivo.
 - **[CRM para WhatsApp](https://techfernandes.com.br/crm/):** contatos, histórico e próximo passo em um só lugar.
 
+## Código aberto
+
+Tudo aqui pode ser usado, copiado e mudado, sob licença MIT.
+
+| Projeto | O que é |
+|---|---|
+| **[Tribunal do Código](https://github.com/renanlocatizfernandes/tribunal-do-codigo)** | A IA julga o seu projeto, com promotor, defesa e juiz, e entrega uma sentença para postar |
+| **[Você pede, a IA faz](https://github.com/renanlocatizfernandes/voce-pede-a-ia-faz)** | Um joguinho que muda a cada rodada com o pedido mais votado. [Jogar](https://renanlocatizfernandes.github.io/voce-pede-a-ia-faz/) |
+| **[Posso publicar?](https://github.com/renanlocatizfernandes/posso-publicar)** | Procura senha exposta, botão que não funciona e dado sem proteção antes de você publicar |
+| **[Museu das Mancadas da IA](https://github.com/renanlocatizfernandes/museu-das-mancadas-da-ia)** | Erros reais da IA, cada um com a fonte e a lição. [Visitar](https://renanlocatizfernandes.github.io/museu-das-mancadas-da-ia/) |
+| **[Da ideia à loja](https://github.com/renanlocatizfernandes/da-ideia-a-loja)** | Seis etapas para publicar um app feito com ajuda da IA, com pedidos prontos |
+| **[Meetily Live Plus](https://github.com/TechFernandesLTDA/meetily)** | Minha versão modificada do [Meetily](https://github.com/Zackriya-Solutions/meetily), da Zackriya Solutions, sem vínculo oficial |
+
 ## Produtos no ar
 
 ### Celular e web
@@ -35,10 +48,6 @@
 | <img src="https://raw.githubusercontent.com/TechFernandesLTDA/.github/main/profile/assets/apps/macforever.webp" width="36" alt=""> | **[MacForever](https://techfernandes.com.br/macforever/)** | A saúde do Mac: backup, segurança, espaço em disco e desempenho | macOS |
 | <img src="https://raw.githubusercontent.com/TechFernandesLTDA/.github/main/profile/assets/apps/macdoor.webp" width="36" alt=""> | **[MacDoor](https://techfernandes.com.br/macdoor/)** | Janelas ao vivo no Dock e troca rápida entre elas | macOS |
 | <img src="https://raw.githubusercontent.com/TechFernandesLTDA/.github/main/profile/assets/apps/meetily.webp" width="36" alt=""> | **[Meetily Live Plus](https://techfernandes.com.br/meetily-live-plus/)** | Grava, transcreve e resume reuniões no próprio computador | macOS · Windows · Linux |
-
-## Código aberto
-
-**[Meetily Live Plus](https://github.com/TechFernandesLTDA/meetily)**, sob licença MIT. É a minha versão modificada do [Meetily](https://github.com/Zackriya-Solutions/meetily), da Zackriya Solutions, sem vínculo oficial. O código dos outros produtos é privado.
 
 ## Com o que eu trabalho
 
