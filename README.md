@@ -55,7 +55,3 @@
 Tem um processo que dá trabalho demais ou uma ideia de aplicativo? Escreva para **[contato@techfernandes.com.br](mailto:contato@techfernandes.com.br)**.
 
 Também estou no [Instagram](https://www.instagram.com/renanlocatizfernandes/), no [YouTube](https://www.youtube.com/c/Renan_kakinho) e na [Twitch](https://www.twitch.tv/renankakinho).
-
----
-
-![Minhas contribuições no GitHub, percorridas por uma cobrinha](https://raw.githubusercontent.com/renanlocatizfernandes/renanlocatizfernandes/output/github-contribution-grid-snake.svg)
